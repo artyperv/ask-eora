@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  backend:
+    image: "backend"
+    build:
+      context: ./backend
+    volumes:
+      - ./backend/:/app
+    ports:
+      - "8000:8000"
+    command: gunicorn -k uvicorn.workers.UvicornWorker -c gunicorn_conf.py app.main:app
+    networks:
+      - internal
+
+networks:
+  internal:
+    driver: bridge
