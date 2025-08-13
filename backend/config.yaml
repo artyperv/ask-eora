@@ -1,0 +1,9 @@
+DEBUG: true
+
+service:
+  API_PREFIX: "/api/v1"
+
+llm:
+  OPENAI_API_KEY: YOUR_TOKEN_HERE
+  MODEL_NAME: gpt-4o-mini
+  SEARCH_VECTOR_STORE_ID:
